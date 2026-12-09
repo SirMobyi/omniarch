@@ -2,6 +2,8 @@
 
 **The ultimate game designer, packaged for an AI agent.**
 
+**[Open the Atlas →](https://sirmobyi.github.io/omniarch/)** · the interactive knowledge graph and example-game design lab
+
 Omniarch gives your coding agent the judgement of a game director, systems designer, narrative designer, UX researcher, behavioural psychologist and technical architect at once. Drop it into a game repo and it maps every system you've built, tells you what's missing, what's broken, what's inconsistent and what to cut, then hands you a prioritised plan with file-and-line evidence.
 
 It's built on a 209-concept game design knowledge base: systems, player psychology, system interdependencies, a 15-phase development roadmap, industry practices, and ten reverse-engineered classics (Breath of the Wild, Hades, Dark Souls, Outer Wilds, RimWorld, Factorio, Subnautica, Stardew Valley, Minecraft, Red Dead Redemption 2). Every principle is tagged by evidence level: research, studio convention, expert view or recommendation.
@@ -63,7 +65,7 @@ A typical full audit reads 15k to 25k tokens of reference.
 
 ## The Atlas
 
-Open `docs/index.html` in a browser (or enable GitHub Pages from `/docs`). Two linked modes:
+Live at **https://sirmobyi.github.io/omniarch/**, or open `docs/index.html` locally. Two linked modes:
 
 - **Knowledge Map**: radial, tree and force graph layouts, minimap, dependency view ranking foundational systems, development roadmap with gates and iteration loops, psychology → mechanics map, case studies, source library.
 - **Lanternfall Lab**: a complete example RPG (a lantern that burns memories in a world going dark) with interactive skill trees, an XP curve tuner, a damage calculator, a loot pity simulator, and a change simulator that traces cascades through the system graph.
