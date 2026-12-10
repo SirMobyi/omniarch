@@ -76,3 +76,7 @@ Every concept links to where it's implemented in Lanternfall, and every Lanternf
 
 - Conference talk titles were verified; books and papers are cited from established literature. Check a source before quoting it.
 - Lanternfall's numbers are illustrative tuning targets, not industry benchmarks.
+
+## License
+
+MIT. See [LICENSE](LICENSE). Cited books, papers and talks remain the property of their authors; Omniarch summarises and references them.
